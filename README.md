@@ -100,9 +100,107 @@ Headless mod:
 
 
 
+\## Proje Dosya Yapısı
+
+
+
+\- driver: WebDriver ve tarayıcı yönetimi
+
+\- hooks: Senaryo başlangıcı, bitişi ve hata ekran görüntüleri
+
+\- pages: Page Object Model sınıfları
+
+\- stepdefs: Cucumber adım tanımları
+
+\- runner: Cucumber test çalıştırıcısı
+
+\- features: Gherkin test senaryoları
+
+
+
+\## Test Sonuçları
+
+
+
+Test tarihi: 13.12.2026
+
+
+
+| Ölçüt | Sonuç |
+
+|---|---:|
+
+| Feature dosyası | 2 |
+
+| Senaryo tanımı | 7 |
+
+| Çalıştırılan test vakası | 9 |
+
+| Başarılı test | 9 |
+
+| Başarısız test | 0 |
+
+| Atlanan test | 0 |
+
+| Başarı oranı | %100 |
+
+| Page Object sınıfı | 3 |
+
+| Test süresi | 61,38 saniye |
+
+
+
+\## Kullanılan Test Teknikleri
+
+
+
+\- Pozitif ve negatif fonksiyonel testler
+
+\- Scenario Outline ve Examples
+
+\- Page Object Model
+
+\- Explicit Wait (WebDriverWait)
+
+\- JUnit assertion kontrolleri
+
+\- Headless tarayıcı çalıştırma
+
+\- Başarısız senaryolarda ekran görüntüsü alma
+
+
+
+\## Test Raporları
+
+
+
+\- \[Cucumber HTML Raporu](docs/sonuclar/cucumber-report.html)
+
+\- \[Cucumber JSON Raporu](docs/sonuclar/cucumber-report.json)
+
+
+
+!\[Selenium Cucumber Test Sonuçları](docs/img/Selenium-Cucumber-Test-Sonuclari.png)
+
+
+
+\## CI/CD
+
+
+
+GitHub Actions iş akışı, main dalına yapılan gönderimlerde
+
+Selenium ve Cucumber testlerini headless modda çalıştıracak
+
+şekilde yapılandırılmıştır.
+
+
+
 \## Proje Durumu
 
 
 
-Test otomasyon altyapısı geliştirilmektedir.
+Yerel ortamda gerçekleştirilen dokuz web otomasyon
+
+testinin tamamı başarıyla sonuçlanmıştır.
 
